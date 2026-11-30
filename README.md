@@ -1,1 +1,2 @@
-# yaradici-qruplar
+# yaradici-qrup
+# innovasiya qrup4
